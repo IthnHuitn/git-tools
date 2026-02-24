@@ -32,7 +32,7 @@
    - Комментарий: Update CHANGELOG.md
 
    - Команда git show отображает информацию о коммите.
-![git_tools1-1](https://github.com/IthnHuitn/git-tools/blob/git_tools/screens/git_tools1-1.png)
+![git_tools1-1](https://github.com/IthnHuitn/git-tools/blob/master/screens/git_tools1-1.png)
 
 
 2. Поиск тега по коммиту:
@@ -45,7 +45,7 @@ git log -1 --oneline 85024d3
 git tag --points-at 85024d3
 ```
 
-![git_tools1-2](https://github.com/IthnHuitn/git-tools/blob/git_tools/screens/git_tools1-2.png)
+![git_tools1-2](https://github.com/IthnHuitn/git-tools/blob/master/screens/git_tools1-2.png)
 
 
 3. Родители коммита b8d720:
@@ -68,7 +68,7 @@ git show b8d720
 git show --pretty=format:"%P" b8d720
 ```
 
-![git_tools1-3](https://github.com/IthnHuitn/git-tools/blob/git_tools/screens/git_tools1-3.png)
+![git_tools1-3](https://github.com/IthnHuitn/git-tools/blob/master/screens/git_tools1-3.png)
       
 4. Хеши и комментарии всех коммитов между тегами v0.12.23 и v0.12.24:
 
@@ -80,7 +80,7 @@ Git позволяет указать диапазон коммитов чере
 git log --oneline v0.12.23..v0.12.24
 ```
 
-![git_tools1-4](https://github.com/IthnHuitn/git-tools/blob/git_tools/screens/git_tools1-4.png)
+![git_tools1-4](https://github.com/IthnHuitn/git-tools/blob/master/screens/git_tools1-4.png)
 
 
 5. Коммит, в котором была создана функция func providerSource(...):
@@ -102,7 +102,7 @@ git log -G'func providerSource\(' --oneline
 git show 8c928e8358 | grep -A 5 'func providerSource('
 ```
 
-![git_tools1-5](https://github.com/IthnHuitn/git-tools/blob/git_tools/screens/git_tools1-5.png)
+![git_tools1-5](https://github.com/IthnHuitn/git-tools/blob/master/screens/git_tools1-5.png)
 
 6. Поиск коммитов, изменявших функцию globalPluginDirs:
 
@@ -115,7 +115,7 @@ git log -S'globalPluginDirs' --oneline
 
 Вывод этой команды даст список всех коммитов, где эта строка появлялась в изменениях.
 
-![git_tools1-6](https://github.com/IthnHuitn/git-tools/blob/git_tools/screens/git_tools1-6.png)
+![git_tools1-6](https://github.com/IthnHuitn/git-tools/blob/master/screens/git_tools1-6.png)
 
 7. Поиск автора функции synchronizedWriters:
 Сначала нужно найти коммит, где эта функция была добавлена. 
@@ -133,6 +133,6 @@ git show 5ac311e2a9 | grep Author
    - Автор: Martin Atkins
 
    - Детали: Функция была добавлена в коммите 5ac311e2a9.
-   
-![git_tools1-7](https://github.com/IthnHuitn/git-tools/blob/git_tools/screens/git_tools1-7.png)
+
+![git_tools1-7](https://github.com/IthnHuitn/git-tools/blob/master/screens/git_tools1-7.png)
 
